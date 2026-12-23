@@ -112,6 +112,7 @@ p { color: var(--muted); }
 .specialty-card p { margin-bottom: 1.5rem; font-size: .9rem; }
 .specialty-card a, .doctor-profile-action { display: flex; align-items: center; gap: .5rem; margin-top: auto; color: #650033; font-size: .78rem; font-weight: 600; }
 
+.doctors { background: var(--off-white); }
 .doctors-grid { max-width: 960px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin: 0 auto; }
 .doctor-card-link { display: block; min-width: 0; }
 .doctor-card { height: 100%; display: grid; grid-template-rows: 380px auto; background: var(--off-white); transition: transform .25s, box-shadow .25s; }
