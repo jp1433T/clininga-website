@@ -1,6 +1,7 @@
 ---
 import Icon from './Icon.astro';
-import { CONTACT_URL, SPECIALTIES } from '../data/site';
+import { SPECIALTIES, whatsappUrl } from '../data/site';
+import { getProfessional } from '../data/professionals';
 ---
 
 <section class="section specialties" id="especialidades">
@@ -10,17 +11,22 @@ import { CONTACT_URL, SPECIALTIES } from '../data/site';
       <p>Atendimento conduzido com responsabilidade, escuta e orientação individualizada.</p>
     </div>
     <div class="specialties-grid">
-      {SPECIALTIES.map((item, index) => (
-        <article class="specialty-card reveal">
-          <span class="card-number">{String(index + 1).padStart(2, '0')}</span>
-          <span class="specialty-icon"><Icon name={item.icon} size={28} /></span>
-          <h3>{item.title}</h3>
-          <p>{item.description}</p>
-          <a href={CONTACT_URL} aria-label={`Agendar atendimento em ${item.title}`}>
-            Agendar atendimento <Icon name="arrow" size={17} />
-          </a>
-        </article>
-      ))}
+      {SPECIALTIES.map((item, index) => {
+        const professional = getProfessional(item.professional);
+        const url = whatsappUrl(`Olá, gostaria de agendar atendimento em ${item.title} com ${professional.shortName}.`, professional.whatsappNumber);
+        return (
+          <article class="specialty-card reveal">
+            <span class="card-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+            <span class="specialty-icon"><Icon name={item.icon} size={28} /></span>
+            <h3>{item.title}</h3>
+            <p>{item.description}</p>
+            <p class="specialty-professional">{professional.shortName}</p>
+            <a class="specialty-action" href={url} target="_blank" rel="noopener noreferrer" aria-label={`Agendar atendimento em ${item.title} com ${professional.shortName}`}>
+              Agendar atendimento <Icon name="arrow" size={17} />
+            </a>
+          </article>
+        );
+      })}
     </div>
   </div>
 </section>

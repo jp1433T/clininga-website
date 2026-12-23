@@ -15,7 +15,7 @@ const cards = [
     {cards.map((card) => (
       <a class="info-card" href={card.href}>
         <span class="icon-box"><Icon name={card.icon} size={25} /></span>
-        <span><small>{card.label}</small><strong>{card.value}</strong></span>
+        <span><small>{card.label}</small><strong style={card.icon === 'clock' ? 'white-space: pre-line' : undefined}>{card.value}</strong></span>
         <Icon name="arrow" size={18} />
       </a>
     ))}

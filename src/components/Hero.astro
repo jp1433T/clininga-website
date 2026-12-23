@@ -4,7 +4,10 @@ import Icon from './Icon.astro';
 ---
 
 <section class="hero" id="inicio" aria-label="Cliningá">
-  <img class="hero-image" src={IMAGES.hero} alt="Fachada da clínica Cliníngo em Maringá ao entardecer" width="1672" height="944" fetchpriority="high" />
+  <picture class="hero-picture">
+    <source media="(max-width: 768px)" srcset={IMAGES.coverMobile} width="1080" height="1440" />
+    <img class="hero-image" src={IMAGES.cover} alt="Fachada da clínica Cliningá em Maringá ao entardecer" width="2048" height="1024" fetchpriority="high" />
+  </picture>
   <div class="container hero-content">
     <p class="eyebrow light hero-hidden-copy"><span></span> Clínica médica em Maringá</p>
     <h1 class="hero-hidden-copy">Cuidado médico com confiança, estrutura e tradição</h1>

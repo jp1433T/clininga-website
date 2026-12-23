@@ -2,36 +2,71 @@
 const galleryCategories = [
   {
     slug: 'recepcao',
-    title: 'Recepção da clínica',
+    title: 'Recepção',
     description: 'Conheça os ambientes de chegada e acolhimento da Cliningá.',
-    imageCount: 7,
+    imageCount: 4,
     alt: 'Recepção da clínica Cliningá',
   },
   {
-    slug: 'ambientes',
-    title: 'Salas de atendimento e área interna',
-    description: 'Consultórios, salas de exames e detalhes da estrutura interna da clínica.',
-    imageCount: 30,
-    alt: 'Sala de atendimento e área interna da Cliningá',
+    slug: 'estacionamento',
+    title: 'Estacionamento',
+    description: 'Conheça o estacionamento da Cliningá.',
+    imageCount: 1,
+    alt: 'Estacionamento',
+  },
+  {
+    slug: 'consultorio-fernando',
+    title: 'Consultório Dr. Fernando',
+    description: 'Conheça o consultório do Dr. Fernando.',
+    imageCount: 3,
+    alt: 'Consultório Dr. Fernando',
+  },
+  {
+    slug: 'endoscopia-colonoscopia',
+    title: 'Sala de exames de endoscopia digestiva e colonoscopia',
+    description: 'Conheça a sala de exames de endoscopia digestiva e colonoscopia.',
+    imageCount: 4,
+    alt: 'Sala de exames de endoscopia digestiva e colonoscopia',
+  },
+  {
+    slug: 'repouso',
+    title: 'Sala de repouso pós-exames',
+    description: 'Conheça a sala de repouso pós-exames.',
+    imageCount: 4,
+    alt: 'Sala de repouso pós-exames',
+  },
+  {
+    slug: 'consultorio-jovita',
+    title: 'Consultório Dra. Jovita',
+    description: 'Conheça o consultório da Dra. Jovita.',
+    imageCount: 5,
+    alt: 'Consultório Dra. Jovita',
+  },
+  {
+    slug: 'exames-ginecologicos',
+    title: 'Sala de exames ginecológicos Dra. Jovita',
+    description: 'Conheça a sala de exames ginecológicos da Dra. Jovita.',
+    imageCount: 7,
+    alt: 'Sala de exames ginecológicos Dra. Jovita',
   },
   {
     slug: 'evora',
     title: 'Espaço Évora',
     description: 'Um espaço reservado, acolhedor e preparado para atendimentos com privacidade.',
-    imageCount: 11,
+    imageCount: 6,
     alt: 'Ambiente do Espaço Évora',
   },
   {
     slug: 'equipe',
     title: 'Equipe Cliningá',
     description: 'Os profissionais que fazem parte do cuidado e da experiência Cliningá.',
-    imageCount: 8,
+    imageCount: 6,
     alt: 'Integrante da equipe Cliningá',
   },
 ].map((category) => ({
   ...category,
   images: Array.from({ length: category.imageCount }, (_, index) => ({
-    src: `/images/structure/gallery/${category.slug}/${category.slug}-${String(index + 1).padStart(2, '0')}.avif`,
+    src: `/images/structure/gallery/${category.slug}/${category.slug}-${String(category.slug === 'recepcao' ? [1, 2, 3, 5][index] : category.slug === 'equipe' ? [1, 2, 4, 5, 6, 7][index] : index + 1).padStart(2, '0')}.${['recepcao', 'estacionamento', 'equipe', 'evora'].includes(category.slug) ? 'webp' : 'avif'}`,
     alt: `${category.alt} — foto ${index + 1}`,
   })),
 }));
@@ -67,26 +102,30 @@ const galleryCategories = [
 
           <div class="structure-category-content">
             <p>{category.description}</p>
-            <div class="structure-photo-grid">
-              {category.images.map((image, imageIndex) => (
-                <button
-                  class="structure-photo"
-                  type="button"
-                  data-gallery-item
-                  data-gallery-group={category.slug}
-                  data-gallery-index={imageIndex}
-                  aria-label={`Ampliar ${image.alt.toLowerCase()}`}
-                  aria-haspopup="dialog"
-                >
-                  <img src={image.src} alt={image.alt} loading="lazy" decoding="async" />
-                  <span aria-hidden="true">
-                    <svg viewBox="0 0 24 24">
-                      <path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"></path>
-                    </svg>
-                  </span>
-                </button>
-              ))}
-            </div>
+            {category.images.length === 0 ? (
+              <p>Fotos em breve.</p>
+            ) : (
+              <div class="structure-photo-grid">
+                {category.images.map((image, imageIndex) => (
+                  <button
+                    class="structure-photo"
+                    type="button"
+                    data-gallery-item
+                    data-gallery-group={category.slug}
+                    data-gallery-index={imageIndex}
+                    aria-label={`Ampliar ${image.alt.toLowerCase()}`}
+                    aria-haspopup="dialog"
+                  >
+                    <img src={image.src} alt={image.alt} loading="lazy" decoding="async" />
+                    <span aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"></path>
+                      </svg>
+                    </span>
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
         </details>
       ))}
