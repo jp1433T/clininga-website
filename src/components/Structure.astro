@@ -4,7 +4,7 @@ const galleryCategories = [
     slug: 'recepcao',
     title: 'Recepção',
     description: 'Conheça os ambientes de chegada e acolhimento da Cliningá.',
-    imageCount: 7,
+    imageCount: 5,
     alt: 'Recepção da clínica Cliningá',
   },
   {
@@ -31,7 +31,7 @@ const galleryCategories = [
 ].map((category) => ({
   ...category,
   images: Array.from({ length: category.imageCount }, (_, index) => ({
-    src: `/images/structure/gallery/${category.slug}/${category.slug}-${String(index + 1).padStart(2, '0')}.avif`,
+    src: `/images/structure/gallery/${category.slug}/${category.slug}-${String(index + 1).padStart(2, '0')}.${category.slug === 'recepcao' ? 'webp' : 'avif'}`,
     alt: `${category.alt} — foto ${index + 1}`,
   })),
 }));
