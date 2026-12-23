@@ -53,7 +53,7 @@ const galleryCategories = [
     slug: 'evora',
     title: 'Espaço Évora',
     description: 'Um espaço reservado, acolhedor e preparado para atendimentos com privacidade.',
-    imageCount: 11,
+    imageCount: 6,
     alt: 'Ambiente do Espaço Évora',
   },
   {
@@ -66,7 +66,7 @@ const galleryCategories = [
 ].map((category) => ({
   ...category,
   images: Array.from({ length: category.imageCount }, (_, index) => ({
-    src: `/images/structure/gallery/${category.slug}/${category.slug}-${String(category.slug === 'recepcao' ? [1, 2, 3, 5][index] : category.slug === 'equipe' ? [1, 2, 4, 5, 6, 7][index] : index + 1).padStart(2, '0')}.${category.slug === 'recepcao' || category.slug === 'equipe' ? 'webp' : 'avif'}`,
+    src: `/images/structure/gallery/${category.slug}/${category.slug}-${String(category.slug === 'recepcao' ? [1, 2, 3, 5][index] : category.slug === 'equipe' ? [1, 2, 4, 5, 6, 7][index] : index + 1).padStart(2, '0')}.${['recepcao', 'equipe', 'evora'].includes(category.slug) ? 'webp' : 'avif'}`,
     alt: `${category.alt} — foto ${index + 1}`,
   })),
 }));
