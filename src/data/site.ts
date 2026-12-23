@@ -34,6 +34,7 @@ export const SPECIALTIES = [
 export const IMAGES = {
   hero: '/images/cliningo-hero.avif',
   cover: '/images/clininga-capa.webp',
+  coverMobile: '/images/clininga-capa-mobile.webp',
   facade: '/images/clinic-hero.avif',
 };
 

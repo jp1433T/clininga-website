@@ -46,5 +46,5 @@ import BrandLogo from './BrandLogo.astro';
 
   menu?.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
   document.addEventListener('keydown', (event) => event.key === 'Escape' && closeMenu());
-  window.matchMedia('(min-width: 769px)').addEventListener('change', closeMenu);
+  window.matchMedia('(min-width: 1025px)').addEventListener('change', closeMenu);
 </script>
