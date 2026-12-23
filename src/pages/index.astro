@@ -102,9 +102,14 @@ const jsonLd = {
 <script>
   const backToTop = document.querySelector<HTMLAnchorElement>('[data-back-to-top]');
   if (backToTop) {
-    const updateVisibility = () => backToTop.classList.toggle('is-visible', window.scrollY > 400);
+    const ctaBanner = document.querySelector('.cta-banner');
+    const updateVisibility = () => {
+      const reachedBanner = !!ctaBanner && ctaBanner.getBoundingClientRect().top <= window.innerHeight;
+      backToTop.classList.toggle('is-visible', reachedBanner);
+    };
     window.addEventListener('scroll', updateVisibility, { passive: true });
     window.addEventListener('pageshow', updateVisibility);
+    window.addEventListener('resize', updateVisibility, { passive: true });
     updateVisibility();
   }
 </script>
