@@ -8,11 +8,46 @@ const galleryCategories = [
     alt: 'Recepção da clínica Cliningá',
   },
   {
-    slug: 'ambientes',
-    title: 'Salas de atendimento e área interna',
-    description: 'Consultórios, salas de exames e detalhes da estrutura interna da clínica.',
-    imageCount: 30,
-    alt: 'Sala de atendimento e área interna da Cliningá',
+    slug: 'estacionamento',
+    title: 'Estacionamento',
+    description: 'Conheça o estacionamento da Cliningá.',
+    imageCount: 0,
+    alt: 'Estacionamento',
+  },
+  {
+    slug: 'consultorio-fernando',
+    title: 'Consultório Dr. Fernando',
+    description: 'Conheça o consultório do Dr. Fernando.',
+    imageCount: 0,
+    alt: 'Consultório Dr. Fernando',
+  },
+  {
+    slug: 'endoscopia-colonoscopia',
+    title: 'Sala de exames de endoscopia digestiva e colonoscopia',
+    description: 'Conheça a sala de exames de endoscopia digestiva e colonoscopia.',
+    imageCount: 0,
+    alt: 'Sala de exames de endoscopia digestiva e colonoscopia',
+  },
+  {
+    slug: 'repouso',
+    title: 'Sala de repouso pós-exames',
+    description: 'Conheça a sala de repouso pós-exames.',
+    imageCount: 0,
+    alt: 'Sala de repouso pós-exames',
+  },
+  {
+    slug: 'consultorio-jovita',
+    title: 'Consultório Dra. Jovita',
+    description: 'Conheça o consultório da Dra. Jovita.',
+    imageCount: 0,
+    alt: 'Consultório Dra. Jovita',
+  },
+  {
+    slug: 'exames-ginecologicos',
+    title: 'Sala de exames ginecológicos Dra. Jovita',
+    description: 'Conheça a sala de exames ginecológicos da Dra. Jovita.',
+    imageCount: 0,
+    alt: 'Sala de exames ginecológicos Dra. Jovita',
   },
   {
     slug: 'evora',
@@ -67,26 +102,30 @@ const galleryCategories = [
 
           <div class="structure-category-content">
             <p>{category.description}</p>
-            <div class="structure-photo-grid">
-              {category.images.map((image, imageIndex) => (
-                <button
-                  class="structure-photo"
-                  type="button"
-                  data-gallery-item
-                  data-gallery-group={category.slug}
-                  data-gallery-index={imageIndex}
-                  aria-label={`Ampliar ${image.alt.toLowerCase()}`}
-                  aria-haspopup="dialog"
-                >
-                  <img src={image.src} alt={image.alt} loading="lazy" decoding="async" />
-                  <span aria-hidden="true">
-                    <svg viewBox="0 0 24 24">
-                      <path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"></path>
-                    </svg>
-                  </span>
-                </button>
-              ))}
-            </div>
+            {category.images.length === 0 ? (
+              <p>Fotos em breve.</p>
+            ) : (
+              <div class="structure-photo-grid">
+                {category.images.map((image, imageIndex) => (
+                  <button
+                    class="structure-photo"
+                    type="button"
+                    data-gallery-item
+                    data-gallery-group={category.slug}
+                    data-gallery-index={imageIndex}
+                    aria-label={`Ampliar ${image.alt.toLowerCase()}`}
+                    aria-haspopup="dialog"
+                  >
+                    <img src={image.src} alt={image.alt} loading="lazy" decoding="async" />
+                    <span aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"></path>
+                      </svg>
+                    </span>
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
         </details>
       ))}
