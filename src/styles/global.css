@@ -172,8 +172,9 @@ p { color: var(--muted); }
 .structure-lightbox-header strong { overflow: hidden; font-family: var(--font-display); font-size: 1rem; font-weight: 500; text-overflow: ellipsis; white-space: nowrap; }
 .structure-lightbox-header span { flex: 0 0 auto; color: #9c9992; font-size: .68rem; letter-spacing: .12em; }
 .structure-lightbox-header button, .structure-lightbox-nav { display: grid; place-items: center; padding: 0; color: var(--white); border: 1px solid rgba(255,255,255,.25); border-radius: 50%; background: rgba(17,17,17,.72); cursor: pointer; transition: border-color .25s, background .25s; }
-.structure-lightbox-header button { width: 46px; height: 46px; flex: 0 0 auto; }
-.structure-lightbox-header button:hover, .structure-lightbox-nav:hover { border-color: #650033; background: #650033; }
+.structure-lightbox-header button { width: 46px; height: 46px; flex: 0 0 auto; background: #967843; border-color: #967843; }
+.structure-lightbox-header button:hover { border-color: #967843; background: #967843; }
+.structure-lightbox-nav:hover { border-color: #650033; background: #650033; }
 .structure-lightbox-header svg, .structure-lightbox-nav svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .structure-lightbox-stage { min-height: 0; position: relative; display: grid; place-items: center; padding: 1.5rem 6rem 2.5rem; touch-action: pan-y pinch-zoom; }
 .structure-lightbox-stage figure { width: 100%; height: calc(100vh - 118px); display: grid; place-items: center; margin: 0; }
