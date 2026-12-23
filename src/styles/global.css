@@ -71,7 +71,7 @@ p { color: var(--muted); }
 
 .hero { position: relative; display: grid; margin-top: 79px; isolation: isolate; color: var(--white); background: var(--ink); }
 .hero-image { display: block; width: 100%; height: auto; object-fit: contain; object-position: center; }
-.hero-content { position: absolute; inset: auto 0 clamp(4rem, 8vw, 8rem); padding-block: 0; }
+.hero-content { position: absolute; inset: auto 0 clamp(8rem, 24%, 16rem); padding-block: 0; }
 .hero-hidden-copy { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); clip-path: inset(50%); white-space: nowrap; pointer-events: none; }
 .hero h1 { max-width: 800px; margin-bottom: 1.5rem; font-size: clamp(2.6rem, 6.2vw, 5rem); font-weight: 500; }
 .hero-lead { max-width: 650px; margin-bottom: 2.3rem; color: #dedcd7; font-size: clamp(1rem, 1.6vw, 1.18rem); }
