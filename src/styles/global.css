@@ -87,6 +87,7 @@ p { color: var(--muted); }
 .info-card small, .contact-item small { display: block; margin-bottom: .25rem; color: #89877f; font-size: .67rem; letter-spacing: .12em; text-transform: uppercase; }
 .info-card strong { display: block; font-size: .87rem; font-weight: 500; line-height: 1.4; }
 
+#sobre { background: var(--off-white); }
 .about-grid { display: grid; grid-template-columns: .93fr 1fr; align-items: center; gap: clamp(3rem, 7vw, 7rem); }
 .about-visual { min-height: 580px; position: relative; }
 .about-visual::before { content: ''; position: absolute; inset: -1rem 3rem 3rem -1rem; z-index: -1; border: 1px solid #d7c7a6; }
