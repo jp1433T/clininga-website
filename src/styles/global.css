@@ -2,6 +2,7 @@
   --ink: #111111;
   --charcoal: #2b2b2b;
   --off-white: #f7f5f0;
+  --beige-gold: #e5d3b3;
   --white: #ffffff;
   --gold: #b9985a;
   --gold-dark: #967843;
@@ -96,7 +97,7 @@ p { color: var(--muted); }
 .about-values strong { font-size: .85rem; }
 .about-values span { color: var(--muted); font-size: .75rem; }
 
-.specialties { background: var(--off-white); }
+.specialties { background: var(--beige-gold); }
 .section-heading { display: grid; grid-template-columns: 1.2fr .8fr; align-items: end; gap: 3rem; margin-bottom: 3.5rem; }
 .section-heading h2 { max-width: 700px; margin-bottom: 0; }
 .section-heading > p { max-width: 460px; margin-bottom: .4rem; }
@@ -124,7 +125,7 @@ p { color: var(--muted); }
 .doctor-photo > span { position: relative; z-index: 1; font-family: var(--font-display); font-size: 4rem; font-weight: 400; letter-spacing: -.06em; }
 .doctor-photo img { width: 100%; height: 100%; object-fit: cover; }
 .photo-placeholder-label { position: absolute; right: 1rem; bottom: 1rem; z-index: 2; padding: .35rem .5rem; color: #c9c6c0; background: rgba(0,0,0,.5); font-size: .58rem; letter-spacing: .08em; text-transform: uppercase; }
-.doctor-info { min-height: 235px; display: flex; flex-direction: column; padding: 1.8rem; border: 1px solid var(--line); border-top: 0; }
+.doctor-info { background: var(--beige-gold); min-height: 235px; display: flex; flex-direction: column; padding: 1.8rem; border: 1px solid var(--line); border-top: 0; }
 .doctor-info > p { margin-bottom: .5rem; color: var(--gold-dark); font-size: .68rem; letter-spacing: .13em; text-transform: uppercase; }
 .doctor-info h3 { margin-bottom: .6rem; font-size: 1.55rem; }
 .doctor-info > span { color: var(--muted); font-size: .88rem; }
@@ -185,7 +186,7 @@ p { color: var(--muted); }
 .cta-inner p { margin-bottom: .5rem; color: #e9dec8; font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; }
 .cta-inner h2 { margin: 0; font-size: clamp(1.8rem, 3vw, 2.8rem); }
 
-.contact { background: var(--off-white); }
+.contact { background: var(--beige-gold); }
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; min-height: 530px; }
 .contact-panel { padding: clamp(2rem, 5vw, 4rem); background: var(--white); }
 .contact-item { display: grid; grid-template-columns: auto 1fr; gap: 1rem; padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
