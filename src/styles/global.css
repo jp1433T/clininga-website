@@ -138,8 +138,8 @@ p { color: var(--muted); }
 .doctor-card .doctor-info { border-bottom-color: var(--gold); }
 
 .structure { color: var(--white); background: var(--ink); }
-.structure-heading { display: grid; grid-template-columns: .42fr 1fr; align-items: end; gap: 3rem; margin-bottom: 3.5rem; }
-.structure-heading .eyebrow { margin: 0 0 .55rem; }
+.structure-heading { display: block; margin-bottom: 3.5rem; }
+.structure-heading .eyebrow { margin: 0 0 1.4rem; }
 .structure-heading > div { display: grid; grid-template-columns: 1.15fr .85fr; align-items: end; gap: 3rem; }
 .structure-heading h2 { max-width: 650px; margin: 0; }
 .structure-heading > div > p { max-width: 430px; margin: 0 0 .5rem; color: #bdbbb5; }
@@ -233,8 +233,6 @@ p { color: var(--muted); }
   .info-card:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
   .about-grid { gap: 4rem; }
   .about-visual, .about-visual img { min-height: 500px; height: 500px; }
-  .structure-heading { display: block; }
-  .structure-heading .eyebrow { margin-bottom: 1.4rem; }
   .structure-photo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .footer-grid { grid-template-columns: 1.3fr 1fr 1fr; }
   .footer-grid > div:last-child { grid-column: 2; }
