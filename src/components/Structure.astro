@@ -11,7 +11,7 @@ const galleryCategories = [
     slug: 'estacionamento',
     title: 'Estacionamento',
     description: 'Conheça o estacionamento da Cliningá.',
-    imageCount: 0,
+    imageCount: 1,
     alt: 'Estacionamento',
   },
   {
@@ -66,7 +66,7 @@ const galleryCategories = [
 ].map((category) => ({
   ...category,
   images: Array.from({ length: category.imageCount }, (_, index) => ({
-    src: `/images/structure/gallery/${category.slug}/${category.slug}-${String(category.slug === 'recepcao' ? [1, 2, 3, 5][index] : category.slug === 'equipe' ? [1, 2, 4, 5, 6, 7][index] : index + 1).padStart(2, '0')}.${['recepcao', 'equipe', 'evora'].includes(category.slug) ? 'webp' : 'avif'}`,
+    src: `/images/structure/gallery/${category.slug}/${category.slug}-${String(category.slug === 'recepcao' ? [1, 2, 3, 5][index] : category.slug === 'equipe' ? [1, 2, 4, 5, 6, 7][index] : index + 1).padStart(2, '0')}.${['recepcao', 'estacionamento', 'equipe', 'evora'].includes(category.slug) ? 'webp' : 'avif'}`,
     alt: `${category.alt} — foto ${index + 1}`,
   })),
 }));
