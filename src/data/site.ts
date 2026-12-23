@@ -26,9 +26,9 @@ export const NAV_ITEMS = [
 ];
 
 export const SPECIALTIES = [
-  { title: 'Ginecologia e Obstetrícia', icon: 'female', professional: 'jovita' },
-  { title: 'Gastro e Coloproctologia', icon: 'gastro', professional: 'fernando' },
-  { title: 'Psicanálise', icon: 'mind', professional: 'jovita' },
+  { title: 'Ginecologia e Obstetrícia', description: 'Acompanhamento da saúde da mulher em suas diferentes fases, com escuta e cuidado individualizado.', icon: 'female', professional: 'jovita' },
+  { title: 'Gastro e Coloproctologia', description: 'Avaliação clínica especializada do sistema digestivo, do cólon e do reto para investigação e acompanhamento médico.', icon: 'gastro', professional: 'fernando' },
+  { title: 'Psicanálise', description: 'Escuta clínica orientada pela psicanálise, com atenção à singularidade e à história de cada pessoa.', icon: 'mind', professional: 'jovita' },
 ] as const;
 
 export const IMAGES = {

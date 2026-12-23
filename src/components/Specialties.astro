@@ -19,8 +19,9 @@ import { getProfessional } from '../data/professionals';
             <span class="card-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
             <span class="specialty-icon"><Icon name={item.icon} size={28} /></span>
             <h3>{item.title}</h3>
+            <p>{item.description}</p>
             <p class="specialty-professional">{professional.shortName}</p>
-            <a class="button button-primary" href={url} target="_blank" rel="noopener noreferrer" aria-label={`Agendar atendimento em ${item.title} com ${professional.shortName}`}>
+            <a class="specialty-action" href={url} target="_blank" rel="noopener noreferrer" aria-label={`Agendar atendimento em ${item.title} com ${professional.shortName}`}>
               Agendar atendimento <Icon name="arrow" size={17} />
             </a>
           </article>
