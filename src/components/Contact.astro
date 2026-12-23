@@ -16,7 +16,7 @@ const [fernando, jovita] = PROFESSIONALS;
       <div class="contact-panel reveal">
         <div class="contact-item"><span class="icon-box"><Icon name="phone" /></span><div><small>Telefones para agendamento</small><a href={phoneHref(PHONE_PRIMARY)}>{PHONE_PRIMARY} — Dr. Fernando</a><a href={phoneHref(PHONE_SECONDARY)}>{PHONE_SECONDARY} — Dra. Jovita</a></div></div>
         <div class="contact-item"><span class="icon-box"><Icon name="pin" /></span><div><small>Endereço</small><p>{ADDRESS}</p></div></div>
-        <div class="contact-item"><span class="icon-box"><Icon name="clock" /></span><div><small>Atendimento</small><p>{HOURS}</p></div></div>
+        <div class="contact-item"><span class="icon-box"><Icon name="clock" /></span><div><small>Atendimento</small><p style="white-space: pre-line">{HOURS}</p></div></div>
         <div class="contact-actions">
           <a class="button button-dark" href={whatsappUrl('Olá, gostaria de agendar uma consulta com o Dr. Fernando.', fernando.whatsappNumber)} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={19} /> WhatsApp Dr. Fernando</a>
           <a class="button button-dark" href={whatsappUrl('Olá, gostaria de agendar uma consulta com a Dra. Jovita.', jovita.whatsappNumber)} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={19} /> WhatsApp Dra. Jovita</a>
