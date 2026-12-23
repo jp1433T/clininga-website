@@ -20,7 +20,7 @@
 .profile-photo::after { width: min(48vw, 520px); aspect-ratio: 1; bottom: -42%; left: -8%; }
 .profile-image-frame { position: relative; z-index: 1; width: min(100%, 1120px); overflow: hidden; background: var(--profile-accent-soft); box-shadow: 0 30px 90px rgba(0, 0, 0, .25); }
 .profile-image-frame img { width: 100%; height: auto; }
-.profile-fernando .profile-image-frame { width: min(100%, 650px); }
+.profile-fernando .profile-image-frame, .profile-jovita .profile-image-frame { width: min(100%, 650px); }
 
 .profile-curriculum { width: min(100% - 2.5rem, 1100px); margin-inline: auto; padding-block: clamp(4.5rem, 9vw, 8rem); }
 .profile-heading { max-width: 850px; margin-bottom: clamp(3rem, 7vw, 5rem); }
@@ -51,7 +51,7 @@
 @media (max-width: 720px) {
   .profile-photo { padding: 0; }
   .profile-image-frame { width: 100%; box-shadow: none; }
-  .profile-fernando .profile-image-frame { width: min(100%, 520px); }
+  .profile-fernando .profile-image-frame, .profile-jovita .profile-image-frame { width: min(100%, 520px); }
   .profile-curriculum { width: min(100% - 1.5rem, 1100px); padding-block: 4rem; }
   .curriculum-grid { grid-template-columns: 1fr; }
   .profile-specialties { margin-inline: -.25rem; }
