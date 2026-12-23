@@ -26,36 +26,9 @@ export const NAV_ITEMS = [
 ];
 
 export const SPECIALTIES = [
-  {
-    title: 'Ginecologia e Obstetrícia',
-    description: 'Acompanhamento da saúde da mulher em suas diferentes fases, com escuta e cuidado individualizado.',
-    icon: 'female',
-  },
-  {
-    title: 'Psicanálise',
-    description: 'Escuta clínica orientada pela psicanálise, com atenção à singularidade e à história de cada pessoa.',
-    icon: 'mind',
-  },
-  {
-    title: 'Exames Médicos',
-    description: 'Estrutura preparada para exames médicos e atendimento cuidadoso em todas as etapas.',
-    icon: 'clipboard',
-  },
-  {
-    title: 'Gastroenterologia',
-    description: 'Avaliação clínica especializada do sistema digestivo para investigação e acompanhamento médico.',
-    icon: 'gastro',
-  },
-  {
-    title: 'Nutrologia',
-    description: 'Avaliação clínica do estado nutricional e acompanhamento individualizado conforme as necessidades do paciente.',
-    icon: 'nutrition',
-  },
-  {
-    title: 'Endoscopia (EDA) e Colonoscopia',
-    description: 'Exames para avaliação do aparelho digestivo, realizados conforme solicitação e orientação médica.',
-    icon: 'exam',
-  },
+  { title: 'Ginecologia e Obstetrícia', icon: 'female', professional: 'jovita' },
+  { title: 'Gastro e Coloproctologia', icon: 'gastro', professional: 'fernando' },
+  { title: 'Psicanálise', icon: 'mind', professional: 'jovita' },
 ] as const;
 
 export const IMAGES = {
